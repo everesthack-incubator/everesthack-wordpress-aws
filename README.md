@@ -1,3 +1,10 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+>
+> This Terraform code deployed the WordPress website for [Everest Hack](https://everest-hack.devfolio.co/overview) on AWS ahead of the event ([archived copy of the site](https://web.archive.org/web/20200821042429/https://www.everest-hack.com/)). Everest Hack is a 36-hour hackathon held in Kathmandu, Nepal (Jul 19–21, 2019), where designers, programmers, problem solvers and entrepreneurs build solutions for societies and companies.
+>
+> The code targets Terraform `~> 0.12` and AWS provider `~> 3.0` and has not been updated since 2020. It is unlikely to work as-is with current tooling and is kept for reference only. Issues and pull requests are not accepted.
+
 ## Usage
 
 The state lives in S3; the backend block is left empty so the bucket is chosen at init time.
